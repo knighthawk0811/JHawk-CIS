@@ -17,9 +17,9 @@ N = Melee Attack
 J = Ranged Attack
 Shift + J = Special Attack
 - {{< newtab url="https://jhawk-cis.netlify.app/student/dungeon-crawler-26-27-dv/" >}}Dungeon-Crawler-26-27-DV (Luigi){{< /newtab >}}
-- {{< newtab url="https://jhawk-cis.netlify.app/student/dungeon-crawler-26-27-nb/" >}}Dungeon-Crawler-26-27-nb (Forbidden Limits){{< /newtab >}}
-- {{< newtab url="https://jhawk-cis.netlify.app/student/dungeon-crawler-26-27-kc/" >}}Dungeon-Crawler-26-27-kc (Flugal){{< /newtab >}}
-- {{< newtab url="https://jhawk-cis.netlify.app/student/dungeon-crawler-26-27-rf/" >}}Dungeon-Crawler-26-27-rf (Mario){{< /newtab >}}
+- {{< newtab url="https://jhawk-cis.netlify.app/student/dungeon-crawler-26-27-nb/" >}}Dungeon-Crawler-26-27-NB (Forbidden Limits){{< /newtab >}}
+- {{< newtab url="https://jhawk-cis.netlify.app/student/dungeon-crawler-26-27-kc/" >}}Dungeon-Crawler-26-27-KC (Flugal){{< /newtab >}}
+- {{< newtab url="https://jhawk-cis.netlify.app/student/dungeon-crawler-26-27-rf/" >}}Dungeon-Crawler-26-27-RF (Mario){{< /newtab >}}
 
 ### Semester 2
 
